@@ -557,6 +557,11 @@ footer a{color:rgba(255,255,255,.35)}
   .hero-kpi{flex-wrap:wrap}
   .hkpi{min-width:45%}
 }
+/* 両方必須の条件欄 */
+.elig-gate .elig-items{gap:.6rem .8rem;align-items:center}
+.elig-gate .elig-item{border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);border-radius:3px;padding:.55rem .9rem;color:#fff}
+.elig-and{font-size:.78rem;font-weight:900;color:#a8d8a8}
+@media(max-width:600px){.elig-gate .elig-items{flex-direction:column;align-items:stretch;text-align:center}.elig-gate .elig-item{justify-content:center}}
 </style>
 </head>
 <body>
@@ -605,7 +610,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="https://lin.ee/Qi9CLLB" class="btn-primary" target="_blank" rel="noopener" onclick="dataLayer.push({event:'line_cv',lp:'wood',cta_location:'hero'});fbq('trackCustom','LineCV',{lp:'wood'})">審査制ウェイティングリストに登録する<small>▶ 公式LINE 属性確認後に情報開示</small></a>
       <p class="hero-cta-note">登録は無料。審査基準を満たした方にのみ物件情報を公開します。</p>
       <div class="hero-elig">
-        <strong>対象：年収1,500万円以上 または 金融資産4,000万円以上</strong>　※1億円超の物件につき、条件外の方はご参加いただけません。
+        <strong>対象：年収1,500万円以上 および 金融資産4,000万円以上</strong>　※1億円超の物件につき、両方の条件を満たさない方はご参加いただけません。
       </div>
     </div>
   </div>
@@ -895,11 +900,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="elig-gate-label">ELIGIBILITY REQUIREMENT</div>
     <div class="elig-title">ハイクラス人材・資産家限定</div>
     <div class="elig-items">
-      <div class="elig-item"><span class="elig-dot"></span>年収 1,500万円以上</div>
-      <div class="elig-item"><span class="elig-dot"></span>金融資産 4,000万円以上保有</div>
+      <div class="elig-item">年収 1,500万円以上</div>
+      <div class="elig-and">および</div>
+      <div class="elig-item">金融資産 4,000万円以上保有</div>
     </div>
     <hr class="elig-sep">
-    <p class="elig-note">※本物件は1億円を超える投資物件となっております。上記いずれかの条件を満たす方のみお申込みいただけます。条件を満たさない場合、物件情報はお届けいたしません。</p>
+    <p class="elig-note">※本物件は1億円を超える投資物件となっております。上記の両方の条件を満たす方のみお申込みいただけます。条件を満たさない場合、物件情報はお届けいたしません。</p>
   </div>
 
   <div class="steps">

@@ -686,6 +686,11 @@ footer a{color:rgba(255,255,255,.35)}
 .faq .a{padding:0 1.25rem 1.2rem 2.6rem;font-size:.86rem;color:var(--body);line-height:1.95}
 .faq .a p + p{margin-top:.6rem}
 
+/* 両方必須の条件欄 */
+.elig-gate .elig-items{gap:.6rem .8rem;align-items:center}
+.elig-gate .elig-item{border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);border-radius:3px;padding:.55rem .9rem;color:#fff}
+.elig-and{font-size:.78rem;font-weight:900;color:#a8d8a8}
+@media(max-width:600px){.elig-gate .elig-items{flex-direction:column;align-items:stretch;text-align:center}.elig-gate .elig-item{justify-content:center}}
 </style>
 </head>
 <body>
@@ -917,8 +922,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="elig-gate-label">ELIGIBILITY REQUIREMENT</div>
     <div class="elig-title">ハイクラス人材・資産家限定</div>
     <div class="elig-items">
-      <div class="elig-item"><span class="elig-dot"></span>年収 1,500万円以上</div>
-      <div class="elig-item"><span class="elig-dot"></span>および 金融資産 4,000万円以上保有</div>
+      <div class="elig-item">年収 1,500万円以上</div>
+      <div class="elig-and">および</div>
+      <div class="elig-item">金融資産 4,000万円以上保有</div>
     </div>
     <hr class="elig-sep">
     <p class="elig-note">※高額な投資物件につき、上記の両方の条件を満たす方のみお申込みいただけます。条件を満たさない場合、物件情報はお届けしません。</p>

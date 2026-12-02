@@ -649,6 +649,11 @@ p,h1,h2,h3,h4,li,td,th,.c-val,.c-key,.hkpi-l,.spec-sub,.gi-caption span{word-bre
 .hkpi{background:rgba(8,28,10,.42)}
 /* 画面の高さが低いノートPC(Surface等)ではヒーローを内容なりの高さに */
 @media(min-width:769px) and (max-height:780px){.hero{min-height:auto}.hero-body{padding:48px 0 40px}.hero-eyebrow{margin-bottom:.8rem}.hero-h{font-size:2rem;margin-bottom:.8rem}.hero-lead{font-size:.95rem;line-height:1.8;margin-bottom:1rem}.hero-kpi{margin-bottom:1rem}.hkpi{padding:.6rem .5rem}.hero-cta .btn-primary{padding:.8rem 2rem}.hero-elig{margin-top:.6rem}}
+/* 両方必須の条件欄 */
+.elig-gate .elig-items{gap:.6rem .8rem;align-items:center}
+.elig-gate .elig-item{border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);border-radius:3px;padding:.55rem .9rem;color:#fff}
+.elig-and{font-size:.78rem;font-weight:900;color:#a8d8a8}
+@media(max-width:600px){.elig-gate .elig-items{flex-direction:column;align-items:stretch;text-align:center}.elig-gate .elig-item{justify-content:center}}
 </style>
 </head>
 <body>
@@ -658,7 +663,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
 <!-- Scarcity -->
-<div class="scarcity">【審査制】<strong><span class="nb">年収1,500万円以上</span> <span class="nb">または</span> <span class="nb">金融資産5,000万円以上の方限定</span></strong>｜<span class="nb">属性確認後、</span><span class="nb">未公開案件を配信</span></div>
+<div class="scarcity">【審査制】<strong><span class="nb">年収1,500万円以上</span> <span class="nb">および</span> <span class="nb">金融資産5,000万円以上の方限定</span></strong>｜<span class="nb">属性確認後、</span><span class="nb">未公開案件を配信</span></div>
 
 <!-- Header -->
 <header>
@@ -696,7 +701,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="https://lin.ee/urIcvg0" class="btn-primary" target="_blank" rel="noopener" onclick="dataLayer.push({event:'line_cv',lp:'steel4f',cta_location:'hero'});fbq('trackCustom','LineCV',{lp:'steel4f'})">審査制ウェイティングリストに登録する<small>▶ 公式LINE 属性確認後に情報開示</small></a>
       <p class="hero-cta-note">登録は無料。審査基準を満たした方にのみ物件情報を公開します。</p>
       <div class="hero-elig">
-        <strong><span class="nb">対象：年収1,500万円以上</span> <span class="nb">または</span> <span class="nb">金融資産5,000万円以上</span></strong><span class="elig-note-line"><span class="nb">※高額な投資物件につき、</span><span class="nb">条件外の方は</span><span class="nb">ご参加いただけません。</span></span>
+        <strong><span class="nb">対象：年収1,500万円以上</span> <span class="nb">および</span> <span class="nb">金融資産5,000万円以上</span></strong><span class="elig-note-line"><span class="nb">※高額な投資物件につき、</span><span class="nb">両方の条件を満たさない方は</span><span class="nb">ご参加いただけません。</span></span>
       </div>
     </div>
   </div>
@@ -1062,11 +1067,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="elig-gate-label">ELIGIBILITY REQUIREMENT</div>
     <div class="elig-title">ハイクラス人材・資産家限定</div>
     <div class="elig-items">
-      <div class="elig-item"><span class="elig-dot"></span>年収 1,500万円以上</div>
-      <div class="elig-item"><span class="elig-dot"></span>金融資産 5,000万円以上保有</div>
+      <div class="elig-item">年収 1,500万円以上</div>
+      <div class="elig-and">および</div>
+      <div class="elig-item">金融資産 5,000万円以上保有</div>
     </div>
     <hr class="elig-sep">
-    <p class="elig-note">※本物件は高額な投資物件となっております。上記いずれかの条件を満たす方のみお申込みいただけます。条件を満たさない場合、物件情報はお届けいたしません。</p>
+    <p class="elig-note">※本物件は高額な投資物件となっております。上記の両方の条件を満たす方のみお申込みいただけます。条件を満たさない場合、物件情報はお届けいたしません。</p>
   </div>
 
   <div class="steps">
